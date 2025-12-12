@@ -1,0 +1,105 @@
+.formulario{
+
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+
+
+}
+
+.form-error {
+    color: #D8000C; /* Rojo */
+    background-color: #FFD2D2;
+    padding: 10px;
+    border-radius: 4px;
+    margin-top: 15px;
+}
+
+.formulario-section {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 30px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    text-align: center;
+    background: #f9f9f9;
+}
+
+.formulario-section h1 {
+    margin-bottom: 25px;
+}
+
+.formulario-section .formulario input {
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.formulario-section .formulario button {
+    padding: 12px;
+    font-size: 18px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.formulario-section .formulario button:hover {
+
+    background-color: #0056b3;
+
+}
+
+/* Estilo para el enlace a la página de registro */
+.registro-link {
+    margin-top: 25px;
+    font-size: 16px;
+}
+
+.registro-link a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.registro-link a:hover {
+    text-decoration: underline;
+}
+
+/* --- Modos Oscuros --- */
+.dark .registro-link a {
+    color: #4dabf7;
+}
+
+.dark .form-error {
+    background-color: #5a1a1a;
+    color: #ffc2c2;
+}
+
+.dark .formulario-section {
+    background: #000;
+    border-color: #444;
+}
+
+.dark .formulario-section .formulario input {
+    background: #333;
+    border-color: #555;
+    color: #fff;
+}
+
+.dark p{
+
+    color: #fff;
+
+}
+
+.dark h1{
+
+    color: #fff;
+
+}
+

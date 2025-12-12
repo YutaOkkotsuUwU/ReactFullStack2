@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.nosotros-container {
+    max-width: 800px;
+    min-height: calc(100vh - 80px); /* Ajustado para considerar el footer */
+    margin: 40px auto 0; /* Eliminado el margen inferior */
+    padding: 30px;
+    border-radius: 12px 12px 0 0; /* Eliminados bordes inferiores */
+    background-color: #fff;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.nosotros-container h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+    font-size: 2.5em;
+    font-weight: bold;
+}
+
+.nosotros-container p {
+    margin-bottom: 20px;
+    line-height: 1.8;
+    color: #333;
+    width: 100%;
+    text-align: justify;
+    font-size: 1.1em;
+}
+
+.nosotros-container img {
+    width: 100%;
+    max-width: 700px;
+    height: 400px;
+    display: block;
+    margin: 20px auto 30px; /* Añadido margen inferior */
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.nosotros-container img:hover {
+    transform: scale(1.02);
+}
+
+/* Dark mode styles */
+.dark .nosotros-container {
+    background-color: #1a1a1a;
+    color: #fff;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+}
+
+.dark .nosotros-container p {
+    color: #e0e0e0;
+}
+
+.dark .nosotros-container h1 {
+    color: #fff;
+}
+
+.dark .nosotros-container img {
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+    opacity: 0.9;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .nosotros-container {
+        margin: 20px 20px 0; /* Eliminado el margen inferior en móvil */
+        padding: 20px;
+    }
+    /* ...existing code... */
+}

@@ -1,0 +1,110 @@
+.registro-section {
+
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 30px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    text-align: center;
+    background: #f9f9f9;
+
+}
+
+.registro-section h1 {
+
+    margin-bottom: 25px;
+
+}
+
+.registro-section .formulario {
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+.registro-section .formulario input {
+
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+
+}
+
+.registro-section .formulario button {
+
+    padding: 12px;
+    font-size: 18px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+
+}
+
+.registro-section .formulario button:hover {
+
+    background-color: #0056b3;
+
+}
+
+.form-error {
+
+    color: #D8000C; 
+    background-color: #FFD2D2;
+    padding: 10px;
+    border-radius: 4px;
+    margin-top: 15px;
+
+}
+
+.form-success {
+
+    color: #4F8A10; 
+    background-color: #DFF2BF;
+    padding: 10px;
+    border-radius: 4px;
+    margin-top: 15px;
+
+}
+
+.login-link {
+
+    margin-top: 25px;
+    font-size: 16px;
+
+}
+
+.login-link a {
+
+    color: #007bff;
+    text-decoration: none;
+
+}
+
+.login-link a:hover {
+
+    text-decoration: underline;
+
+}
+
+.dark .registro-section {
+    background: #000;
+    border-color: #444;
+}
+
+.dark .registro-section .formulario input {
+    background: #333;
+    border-color: #555;
+    color: #fff;
+}
+
+.dark .form-success{
+
+    color: #000;
+
+}

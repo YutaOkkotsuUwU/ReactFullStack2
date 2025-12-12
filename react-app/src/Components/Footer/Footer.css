@@ -1,0 +1,79 @@
+*{
+
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+  
+}
+
+
+.footer {
+  
+  width: 100%;
+  padding: 20px 0;
+  text-align: center;
+  background: #fff;
+  color: #333;
+  position: relative;
+  bottom: 0;
+  
+}
+
+.social-icons {
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 20px;
+  
+}
+
+.facebook img{
+  
+  width: 70px;
+  height: 70px;
+
+}
+
+.x img{
+
+  width: 70px;
+  height: 70px;
+  
+}
+
+.discord img{
+
+  width: 68px;
+  height: 68px;
+
+}
+
+.instagram img {
+
+  width: 70px;
+  height: 70px;
+
+}
+
+.dark .footer {
+
+  background: #000;
+  color: #fff;
+  
+}
+
+.dark img{
+
+  filter: invert(0);
+
+}
+
+@media screen and (max-width: 480px) {
+  .social-icons {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
